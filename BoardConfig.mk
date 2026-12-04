@@ -24,8 +24,8 @@ AB_OTA_PARTITIONS += \
     odm \
     vbmeta_vendor \
     vbmeta_system
-BOARD_BUILD_VENDOR_BOOT_IMAGE := true
-BOARD_MOVE_RECOVERY_RESOURCES_TO_VENDOR_BOOT := true
+# BOARD_BUILD_VENDOR_BOOT_IMAGE := true
+# BOARD_MOVE_RECOVERY_RESOURCES_TO_VENDOR_BOOT := true
 
 # Architecture
 TARGET_ARCH := arm64
